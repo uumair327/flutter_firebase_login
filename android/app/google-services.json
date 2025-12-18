@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "277091966180",
+    "project_id": "flutter-firebase-login-b91b2",
+    "storage_bucket": "flutter-firebase-login-b91b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277091966180:android:931f6bab7e1aa0d05060f1",
+        "android_client_info": {
+          "package_name": "com.glimfo.flutter_firebase_login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAYO_5plHYuioiBziVdVDUh1WfSesCzz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
